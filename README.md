@@ -933,3 +933,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ![Footer](https://img.shields.io/badge/Made_With-❤️_By_Aditya_Sharma-00D4FF?style=for-the-badge&animation=slight)
 
 </div>
+
+## Co-author Update
+This is a co-authored update for Pair Extraordinaire badge.
