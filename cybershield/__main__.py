@@ -302,7 +302,7 @@ Examples:
                 console.print(f"\n[bold green]Starting CyberShield Dashboard on http://{args.host}:{args.port}[/bold green]\n")
             else:
                 print(f"\nStarting CyberShield Dashboard on http://{args.host}:{args.port}\n")
-            app.run(debug=True, host=args.host, port=args.port)
+            app.run(debug=os.environ.get("FLASK_DEBUG", "0") == "1", host=args.host, port=args.port)
         except ImportError as e:
             if HAS_RICH:
                 console.print(f"[red]Error: {e}[/red]")

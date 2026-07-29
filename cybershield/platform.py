@@ -201,11 +201,9 @@ def check_dependencies():
 
 def install_missing_deps(missing):
     """Attempt to install missing dependencies."""
-    import pip
-    
     for package in missing:
         try:
-            pip.main(["install", package])
+            subprocess.check_call([sys.executable, "-m", "pip", "install", package])
         except Exception as e:
             print(f"Failed to install {package}: {e}")
             return False

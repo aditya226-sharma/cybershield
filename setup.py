@@ -6,18 +6,6 @@ import sys
 with open("requirements.txt", "r") as f:
     requirements = [line.strip() for line in f if line.strip() and not line.startswith("#")]
 
-# Platform-specific requirements
-linux_requirements = []
-windows_requirements = []
-macos_requirements = []
-
-if platform.system() == "Linux":
-    requirements.extend(linux_requirements)
-elif platform.system() == "Windows":
-    requirements.extend(windows_requirements)
-elif platform.system() == "Darwin":
-    requirements.extend(macos_requirements)
-
 setup(
     name="cybershield",
     version="1.0.0",
